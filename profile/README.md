@@ -16,8 +16,8 @@
 
 ### 輸入法 · Input Methods
 
-- **[`rime-hakka`](https://github.com/HakkaCL/rime-hakka) · 客家話多腔 Rime 輸入方案**<br>
-  10 套客家話方言方案（主推 8 腔＋精簡字表 2 腔，207,109 條全繁體詞條），採用擴展客拼，支援民間拼寫、普通話反查與東風破一鍵安裝
+- **[`rime-hakka`](https://github.com/HakkaCL/rime-hakka) · 客家話 Rime 輸入方案**<br>
+  預設採用標準惠陽腔（9,852 單字 / 26,634 詞彙，全繁體），採用擴展客拼，支援民間拼寫、普通話反查與東風破一鍵安裝；亦提供其他方言點按需選裝
 
 ### 語言數據庫 · Datasets
 
