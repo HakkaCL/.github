@@ -1,7 +1,7 @@
 # 客家話計算語言學工作組 · HakkaCL
 
-致力於客家話的音韻規範、開源字詞語料庫、歷時音韻推導與多語言計算工具建設。  
-*Open-source phonological standards, lexical datasets, historical derivations, and multilingual computational toolkits for Hakka Languages.*
+致力於客家話的音韻規範、開源字詞語料庫、歷時音韻推導與客家話的計算語言學工具建設。  
+*Open-source phonological standards, lexical datasets, historical derivations, and computational linguistics toolkits for Hakka Languages.*
 
 ---
 
