@@ -14,6 +14,11 @@
 - **[`hakka`](https://github.com/HakkaCL/hakka) · 客家話計算語言學工具庫**<br>
   擴展客拼 / IPA / 廣東客拼 / 香港羅馬字無損互轉、多點連讀變調引擎，以及 229 個客家方言點音系與字詞典；`PyHakka` / `@hakkacl/hakka` / `hakka`
 
+### 輸入法 · Input Methods
+
+- **[`rime-hakka`](https://github.com/HakkaCL/rime-hakka) · 客家話多腔調 Rime 輸入方案**<br>
+  10 套客家話方言方案（主推 8 腔＋精簡字表 2 腔，207,109 條全繁體詞條），採用擴展客拼（H++），支援純字母免標調輸入、民間拼寫相容、普通話反查與東風破一鍵安裝
+
 ### 語言數據庫 · Datasets
 
 - **[`Hakka-Char-Tables`](https://github.com/HakkaCL/Hakka-Char-Tables) · 客家話字音表**<br>
@@ -36,6 +41,8 @@
   [![PyPI](https://img.shields.io/pypi/v/to-hakka)](https://pypi.org/project/to-hakka/) [![npm](https://img.shields.io/npm/v/to-hakka)](https://www.npmjs.com/package/to-hakka) [![crates.io](https://img.shields.io/crates/v/to-hakka)](https://crates.io/crates/to-hakka)
 - **`hakka`** (`PyHakka` / `@hakkacl/hakka` / `hakka`)<br>
   [![PyPI](https://img.shields.io/pypi/v/PyHakka)](https://pypi.org/project/PyHakka/) [![npm](https://img.shields.io/npm/v/@hakkacl/hakka)](https://www.npmjs.com/package/@hakkacl/hakka) [![crates.io](https://img.shields.io/crates/v/hakka)](https://crates.io/crates/hakka)
+- **`rime-hakka`** (Rime / 東風破 Plum)<br>
+  [![GitHub Release](https://img.shields.io/github/v/release/HakkaCL/rime-hakka)](https://github.com/HakkaCL/rime-hakka/releases)
 
 ---
 
