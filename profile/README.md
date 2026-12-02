@@ -41,7 +41,7 @@
 
 ## 核心規範與文檔 · Specifications
 
-- **[擴展客家語拼音方案規範（擴展客拼，H++）](https://github.com/HakkaCL/hakka/blob/main/docs/hpp-spec.md)** — 統一覆蓋各客家方言點的音位拼寫與 IPA 對應規範
+- **[擴展客家語拼音方案（擴展客拼，H++）](https://github.com/HakkaCL/hakka/blob/main/docs/hpp-spec.md)** — 統一覆蓋各客家方言點的音位拼寫與 IPA 對應規範
 - **[標準惠陽腔音系規範](https://github.com/HakkaCL/to-hakka/blob/main/docs/huiyang-standard.md)** — `to-hakka` 與 `hakka` 預設標準腔調（六調 `44/11/31/53/1/5`，泥來分立）
 - **[連讀變調與音段同化規則](https://github.com/HakkaCL/hakka/blob/main/docs/sandhi-rules.md)** — 梅縣、五華、長汀、臺灣四縣、臺灣海陸與大埔百侯變調規則形式化說明
 - **[字音表欄位規範](https://github.com/HakkaCL/Hakka-Char-Tables/blob/main/docs/schema.md)** · **[詞音表欄位規範](https://github.com/HakkaCL/Hakka-Word-Tables/blob/main/docs/schema.md)** — 統一 TSV 欄位結構、繁簡標記與出處體例
