@@ -10,14 +10,14 @@
 ### 工具庫 · Toolkits
 
 - **[`to-hakka`](https://github.com/HakkaCL/to-hakka) · 客家話漢字轉拼音工具**<br>
-  標準惠陽腔漢字注音（11,855 字 / 26,348 詞），支援簡繁輸入、詞級多音消歧、HPS-Ext 與 IPA 輸出；Python / npm / Rust 零依賴
+  標準惠陽腔漢字注音（11,855 字 / 26,348 詞），支援簡繁輸入、詞級多音消歧、擴展客拼與 IPA 輸出；Python / npm / Rust 零依賴
 - **[`hakka`](https://github.com/HakkaCL/hakka) · 客家話計算語言學工具庫**<br>
-  HPS-Ext / IPA / 廣東客拼 / 香港羅馬字無損互轉、多點連讀變調引擎，以及 229 個客家方言點音系與字詞典；`PyHakka` / `@hakkacl/hakka` / `hakka`
+  擴展客拼 / IPA / 廣東客拼 / 香港羅馬字無損互轉、多點連讀變調引擎，以及 229 個客家方言點音系與字詞典；`PyHakka` / `@hakkacl/hakka` / `hakka`
 
 ### 語言數據庫 · Datasets
 
 - **[`Hakka-Char-Tables`](https://github.com/HakkaCL/Hakka-Char-Tables) · 客家話字音表**<br>
-  10 個方言點、64,855 條讀音記錄（簡繁兼收，含 HPS-Ext 客拼、聲韻調切分與 IPA，CC BY 4.0）
+  10 個方言點、64,855 條讀音記錄（簡繁兼收，含擴展客拼、聲韻調切分與 IPA，CC BY 4.0）
 - **[`Hakka-Word-Tables`](https://github.com/HakkaCL/Hakka-Word-Tables) · 客家話詞音表**<br>
   9 個方言點、120,189 條／111,692 詞形（涵蓋一般多字詞、熟語、諺語、歇後語與語法框式）
 
@@ -41,7 +41,7 @@
 
 ## 核心規範與文檔 · Specifications
 
-- **[客家語拼音擴展方案（HPS-Ext）](https://github.com/HakkaCL/hakka/blob/main/docs/hps-ext-spec.md)** — 統一覆蓋各客家方言點的音位拼寫與 IPA 對應規範
+- **[擴展客家語拼音方案規範（擴展客拼，H++）](https://github.com/HakkaCL/hakka/blob/main/docs/hpp-spec.md)** — 統一覆蓋各客家方言點的音位拼寫與 IPA 對應規範
 - **[標準惠陽腔音系規範](https://github.com/HakkaCL/to-hakka/blob/main/docs/huiyang-standard.md)** — `to-hakka` 與 `hakka` 預設標準腔調（六調 `44/11/31/53/1/5`，泥來分立）
 - **[連讀變調與音段同化規則](https://github.com/HakkaCL/hakka/blob/main/docs/sandhi-rules.md)** — 梅縣、五華、長汀、臺灣四縣、臺灣海陸與大埔百侯變調規則形式化說明
 - **[字音表欄位規範](https://github.com/HakkaCL/Hakka-Char-Tables/blob/main/docs/schema.md)** · **[詞音表欄位規範](https://github.com/HakkaCL/Hakka-Word-Tables/blob/main/docs/schema.md)** — 統一 TSV 欄位結構、繁簡標記與出處體例
