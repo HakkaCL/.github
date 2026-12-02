@@ -9,33 +9,33 @@
 
 ### 工具庫 · Toolkits
 
-| 倉庫 | 定位 | 核心內容 |
-|---|---|---|
-| [`to-hakka`](https://github.com/HakkaCL/to-hakka) | **客家話漢字轉拼音工具** | 標準惠陽腔漢字注音（11,855 字 / 26,348 詞），支援簡繁輸入、詞級多音消歧、HPS-Ext 與 IPA 輸出；Python / npm / Rust 零依賴 |
-| [`hakka`](https://github.com/HakkaCL/hakka) | **客家話計算語言學工具庫** | HPS-Ext / IPA / 廣東客拼 / 香港羅馬字無損互轉、多點連讀變調引擎，以及 229 個客家方言點音系與字詞典；`PyHakka` / `@hakkacl/hakka` / `hakka` |
+- **[`to-hakka`](https://github.com/HakkaCL/to-hakka) · 客家話漢字轉拼音工具**<br>
+  標準惠陽腔漢字注音（11,855 字 / 26,348 詞），支援簡繁輸入、詞級多音消歧、HPS-Ext 與 IPA 輸出；Python / npm / Rust 零依賴
+- **[`hakka`](https://github.com/HakkaCL/hakka) · 客家話計算語言學工具庫**<br>
+  HPS-Ext / IPA / 廣東客拼 / 香港羅馬字無損互轉、多點連讀變調引擎，以及 229 個客家方言點音系與字詞典；`PyHakka` / `@hakkacl/hakka` / `hakka`
 
 ### 語言數據庫 · Datasets
 
-| 倉庫 | 定位 | 規模與覆蓋 |
-|---|---|---|
-| [`Hakka-Char-Tables`](https://github.com/HakkaCL/Hakka-Char-Tables) | **客家話字音表** | 10 個方言點、64,855 條讀音記錄（簡繁兼收，含 HPS-Ext 客拼、聲韻調切分與 IPA，CC BY 4.0） |
-| [`Hakka-Word-Tables`](https://github.com/HakkaCL/Hakka-Word-Tables) | **客家話詞音表** | 9 個方言點、120,189 條／111,692 詞形（涵蓋一般多字詞、熟語、諺語、歇後語與語法框式） |
+- **[`Hakka-Char-Tables`](https://github.com/HakkaCL/Hakka-Char-Tables) · 客家話字音表**<br>
+  10 個方言點、64,855 條讀音記錄（簡繁兼收，含 HPS-Ext 客拼、聲韻調切分與 IPA，CC BY 4.0）
+- **[`Hakka-Word-Tables`](https://github.com/HakkaCL/Hakka-Word-Tables) · 客家話詞音表**<br>
+  9 個方言點、120,189 條／111,692 詞形（涵蓋一般多字詞、熟語、諺語、歇後語與語法框式）
 
 ### 歷時推導與工具鏈 · Historical Phonology & Tooling
 
-| 倉庫 | 定位 | 核心內容 |
-|---|---|---|
-| [`Hakka-TshetUinh`](https://github.com/HakkaCL/Hakka-TshetUinh) | **客家話《切韻》推導庫** | 覆蓋 10 個客家方言點的可執行 `tshet-uinh` 歷時音韻推導器、《廣韻》語音畫像、嚴格例外字庫與跨點音變總矩陣 |
-| [`Sinitic-Lexicon-Skills`](https://github.com/HakkaCL/Sinitic-Lexicon-Skills) | **方言計算語言學通用 Agent Skills** | 面向漢語各主要方言的 Agent Skills 與獨立 CLI：紙本 OCR 建表、多引擎校勘、多音詞表消歧、簡繁校驗與《切韻》推導 |
+- **[`Hakka-TshetUinh`](https://github.com/HakkaCL/Hakka-TshetUinh) · 客家話《切韻》推導庫**<br>
+  覆蓋 10 個客家方言點的可執行 `tshet-uinh` 歷時音韻推導器、《廣韻》語音畫像、嚴格例外字庫與跨點音變總矩陣
+- **[`Sinitic-Lexicon-Skills`](https://github.com/HakkaCL/Sinitic-Lexicon-Skills) · 方言計算語言學通用 Agent Skills**<br>
+  面向漢語各主要方言的 Agent Skills 與獨立 CLI：紙本 OCR 建表、多引擎校勘、多音詞表消歧、簡繁校驗與《切韻》推導
 
 ---
 
 ## 套件發佈 · Packages
 
-| 專案 | npm | crates.io | Python |
-|---|---|---|---|
-| **`to-hakka`** | [![npm](https://img.shields.io/npm/v/to-hakka)](https://www.npmjs.com/package/to-hakka) | [![crates.io](https://img.shields.io/crates/v/to-hakka)](https://crates.io/crates/to-hakka) | [`to-hakka` (source)](https://github.com/HakkaCL/to-hakka/tree/main/python) |
-| **`hakka`** | [![npm](https://img.shields.io/npm/v/@hakkacl/hakka)](https://www.npmjs.com/package/@hakkacl/hakka) | [![crates.io](https://img.shields.io/crates/v/hakka)](https://crates.io/crates/hakka) | [`PyHakka` (source)](https://github.com/HakkaCL/hakka/tree/main/python) |
+- **`to-hakka`** · [`to-hakka` (source)](https://github.com/HakkaCL/to-hakka/tree/main/python)<br>
+  [![npm](https://img.shields.io/npm/v/to-hakka)](https://www.npmjs.com/package/to-hakka) [![crates.io](https://img.shields.io/crates/v/to-hakka)](https://crates.io/crates/to-hakka)
+- **`hakka`** · [`PyHakka` (source)](https://github.com/HakkaCL/hakka/tree/main/python)<br>
+  [![npm](https://img.shields.io/npm/v/@hakkacl/hakka)](https://www.npmjs.com/package/@hakkacl/hakka) [![crates.io](https://img.shields.io/crates/v/hakka)](https://crates.io/crates/hakka)
 
 ---
 
