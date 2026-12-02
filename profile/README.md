@@ -32,10 +32,10 @@
 
 ## 套件發佈 · Packages
 
-- **`to-hakka`** · [`to-hakka` (source)](https://github.com/HakkaCL/to-hakka/tree/main/python)<br>
-  [![npm](https://img.shields.io/npm/v/to-hakka)](https://www.npmjs.com/package/to-hakka) [![crates.io](https://img.shields.io/crates/v/to-hakka)](https://crates.io/crates/to-hakka)
-- **`hakka`** · [`PyHakka` (source)](https://github.com/HakkaCL/hakka/tree/main/python)<br>
-  [![npm](https://img.shields.io/npm/v/@hakkacl/hakka)](https://www.npmjs.com/package/@hakkacl/hakka) [![crates.io](https://img.shields.io/crates/v/hakka)](https://crates.io/crates/hakka)
+- **`to-hakka`**<br>
+  [![PyPI](https://img.shields.io/pypi/v/to-hakka)](https://pypi.org/project/to-hakka/) [![npm](https://img.shields.io/npm/v/to-hakka)](https://www.npmjs.com/package/to-hakka) [![crates.io](https://img.shields.io/crates/v/to-hakka)](https://crates.io/crates/to-hakka)
+- **`hakka`** (`PyHakka` / `@hakkacl/hakka` / `hakka`)<br>
+  [![PyPI](https://img.shields.io/pypi/v/PyHakka)](https://pypi.org/project/PyHakka/) [![npm](https://img.shields.io/npm/v/@hakkacl/hakka)](https://www.npmjs.com/package/@hakkacl/hakka) [![crates.io](https://img.shields.io/crates/v/hakka)](https://crates.io/crates/hakka)
 
 ---
 
