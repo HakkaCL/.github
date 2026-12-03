@@ -9,9 +9,9 @@
 
 ### 工具庫 · Toolkits
 
-- **[`to-hakka`](https://github.com/HakkaCL/to-hakka) · 客家話漢字轉拼音工具**<br>
+- **[`to-hakka`](https://github.com/HakkaCL/to-hakka) · 客家話漢字轉拼音工具程式庫**<br>
   標準惠陽腔漢字注音（11,855 字 / 26,348 詞），支援簡繁輸入、詞級多音消歧、擴展客拼與 IPA 輸出；Python / npm / Rust 零依賴
-- **[`hakka`](https://github.com/HakkaCL/hakka) · 客家話計算語言學工具庫**<br>
+- **[`hakka`](https://github.com/HakkaCL/hakka) · 客家話計算語言學工具程式庫**<br>
   擴展客拼 / IPA / 廣東客拼 / 香港羅馬字無損互轉、多點連讀變調引擎，以及 229 個客家方言點音系與字詞典；`PyHakka` / `@hakkacl/hakka` / `hakka`
 
 ### 輸入法 · Input Methods
