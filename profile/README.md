@@ -3,7 +3,7 @@
 致力於客家話開源語料、音韻研究與計算語言學工具建設。  
 *Open-source corpora, phonological research, and computational tools for Hakka varieties.*
 
-## 加入我們 · Join Us
+### 加入我們 · Join Us
 
 我們正在招募志願者！歡迎流利講客家話（不限腔調）、願以客家話打字寫客文的夥伴加入；具程式開發、NLP 或語音技術背景更佳。
 
