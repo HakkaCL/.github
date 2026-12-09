@@ -24,6 +24,8 @@
 
 - **[`rime-hakka`](https://github.com/HakkaCL/rime-hakka) · 客家話 Rime 輸入方案**<br>
   標準惠陽腔客家話輸入方案（9,852 單字 / 26,634 詞彙），採用擴展客拼，支援民間拼寫、普通話反查與東風破一鍵安裝
+- **[`rime-hakka-web`](https://github.com/HakkaCL/rime-hakka-web) · 客家話網頁輸入法**<br>
+  免安裝的網頁試打版；沿用 `rime-hakka` 詞典與 `.gram` 語法模型，支援十個方言點、帶調候選與智慧整句（[線上試打](https://hakkacl.github.io/rime-hakka-web/)）
 
 ### 語言數據庫 · Datasets
 
