@@ -13,12 +13,17 @@
 
 ## 專案導覽 · Repositories
 
+### 互動地圖 · Digital Atlas
+
+- **[`HakkaAtlas`](https://github.com/HakkaCL/HakkaAtlas) · 客家方言數字地圖集**<br>
+  覆蓋 229 個客家與畬話方言點、17,775 字分片字音地圖、105 項中古音類同言線、82 個方言島七原鄉溯源與 1860–2024 百年歷時演變，支援電腦與手機端互動瀏覽（[線上地圖](https://hakkacl.github.io/HakkaAtlas/)）
+
 ### 工具庫 · Toolkits
 
 - **[`to-hakka`](https://github.com/HakkaCL/to-hakka) · 客家話漢字轉拼音工具程式庫**<br>
-  標準惠陽腔漢字注音（11,855 字 / 26,348 詞），支援簡繁輸入、詞級多音消歧、擴展客拼與 IPA 輸出；Python / npm / Rust 零依賴
+  超輕量（< 1 MB）標準惠陽腔漢字注音（11,855 字 / 26,348 詞），支援簡繁輸入、詞級多音消歧、擴展客拼與 IPA 輸出；Python / npm / Rust 零依賴
 - **[`hakka`](https://github.com/HakkaCL/hakka) · 客家話計算語言學工具程式庫**<br>
-  擴展客拼 / IPA / 廣東客拼 / 香港羅馬字無損互轉、多點連讀變調引擎，以及 229 個客家方言點音系與字詞典；`PyHakka` / `@hakkacl/hakka` / `hakka`
+  覆蓋 229 個方言點（含臺灣六腔，16 腔具整詞詞庫，706,724 字／242,254 詞）：擴展客拼 / IPA / 廣東客拼 / 香港羅馬字無損互轉、多點連讀變調、多腔句子級 G2P、中古音地位與 105 項特徵查詢、純標準庫 CLTS 方言計量與 `pyhakka` CLI；`PyHakka` / `@hakkacl/hakka` / `hakka`
 
 ### 輸入法 · Input Methods
 
@@ -30,9 +35,9 @@
 ### 語言數據庫 · Datasets
 
 - **[`Hakka-Char-Tables`](https://github.com/HakkaCL/Hakka-Char-Tables) · 客家話字音表**<br>
-  10 個方言點、64,855 條讀音記錄（簡繁兼收，含擴展客拼、聲韻調切分與 IPA，CC BY 4.0）
+  10 個方言點、66,596 條讀音記錄（簡繁兼收，含擴展客拼、聲韻調切分與 IPA，CC BY 4.0）
 - **[`Hakka-Word-Tables`](https://github.com/HakkaCL/Hakka-Word-Tables) · 客家話詞音表**<br>
-  9 個方言點、120,189 條／111,692 詞形（涵蓋一般多字詞、熟語、諺語、歇後語與語法框式）
+  9 個方言點、126,132 條／117,582 詞形（涵蓋一般多字詞、熟語、諺語、歇後語與語法框式）
 
 ### 歷時推導與工具鏈 · Historical Phonology & Tooling
 
