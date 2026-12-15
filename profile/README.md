@@ -34,6 +34,8 @@
 
 ### 語言數據庫 · Datasets
 
+- **[`Hakka-CLDF`](https://github.com/HakkaCL/Hakka-CLDF) · 客家話 CLDF 數據集與方言計量基座**<br>
+  以 CLDF 1.2 編譯 229 個公開授權客家與畬話方言點（1860–2024）、17,775 字 CLTS/BIPA 規範字音、105 項中古音演變特徵編碼及系統發生、方言島溯源與百年歷時演變數據
 - **[`Hakka-Char-Tables`](https://github.com/HakkaCL/Hakka-Char-Tables) · 客家話字音表**<br>
   10 個方言點、66,596 條讀音記錄（簡繁兼收，含擴展客拼、聲韻調切分與 IPA，CC BY 4.0）
 - **[`Hakka-Word-Tables`](https://github.com/HakkaCL/Hakka-Word-Tables) · 客家話詞音表**<br>
